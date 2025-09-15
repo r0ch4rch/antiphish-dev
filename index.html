@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AntiPhish — Verificador de Links</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <img src="assets/AntiPhish.png" alt="Logo AntiPhish" />
+      <p class="lead">Identifique links suspeitos em segundos.</p>
+    </section>
+    <aside class="scanner">
+      <h2>Scanner</h2>
+      <form id="scanForm">
+        <label for="urlInput">Cole a URL para verificar</label>
+        <div class="input-wrap">
+          <input id="urlInput" type="url" placeholder="https://exemplo.com" required />
+          <button id="scanBtn" type="submit">Verificar</button>
+        </div>
+      </form>
+
+      <div class="status" id="status">
+        <div id="resultText">Aguardando verificação...</div>
+      </div>
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
